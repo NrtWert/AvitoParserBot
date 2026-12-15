@@ -1,4 +1,4 @@
-# Avito Monitor Bot
+# Avito Parser Bot
 
 Telegram-бот для мониторинга новых объявлений Avito по выбранным моделям iPhone, городам и диапазонам цен.
 
