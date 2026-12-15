@@ -1,0 +1,5 @@
+pyTelegramBotAPI
+selenium
+selectolax
+setproctitle
+python-dotenv
